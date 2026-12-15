@@ -24,7 +24,7 @@ const normalizeStatus = (status) => {
     const value = String(status || '').trim().toLowerCase().replace(/[\s-]+/g, '_');
 
     // Map every in-progress spelling to the database's in_progress value.
-    if (value === 'in_progress' || value === 'in progress' || value === 'in-progress') {
+    if (value === 'in_progress' || value === 'in progress' || value === 'in-progress' || value === 'inprogress' ) {
         return 'in_progress';
     }
     // Preserve completed as a valid database status.
