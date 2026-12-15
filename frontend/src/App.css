@@ -1,13 +1,21 @@
+/* Center the application vertically and horizontally on the full page. */
 .task-page {
+  /* Make the page fill the browser viewport. */
   min-height: 100vh;
+  /* Use CSS grid for page-level centering. */
   display: grid;
   place-items: center;
+  /* Keep space between the card and viewport edges. */
   padding: 40px 20px;
+  /* Apply the light page background. */
   background: #f4f7fb;
 }
 
+/* Define the container that holds the task manager UI. */
 .task-card {
+  /* Limit the card width while keeping it responsive. */
   width: min(760px, 100%);
+  /* Make the card surface white. */
   background: #fff;
   border: 1px solid #e6ebf2;
   border-radius: 16px;
@@ -16,6 +24,7 @@
   text-align: left;
 }
 
+/* Style the small uppercase workspace label. */
 .eyebrow {
   margin: 0 0 6px;
   color: #5b67db;
@@ -24,23 +33,27 @@
   letter-spacing: 1.4px;
 }
 
+/* Style the main task manager heading. */
 .task-card h1 {
   margin: 0;
   color: #172033;
   font-size: 38px;
 }
 
+/* Style the completed-task progress summary. */
 .summary {
   margin: 6px 0 24px;
   color: #718096;
 }
 
+/* Arrange the title input and add button horizontally. */
 .task-form {
   display: flex;
   gap: 10px;
   margin-bottom: 20px;
 }
 
+/* Let the title input use available form width. */
 .task-form input {
   flex: 1;
   min-width: 0;
@@ -50,6 +63,7 @@
   font: inherit;
 }
 
+/* Apply shared button shape and interaction styling. */
 .task-form button,
 .delete-button {
   border: 0;
@@ -59,16 +73,19 @@
   cursor: pointer;
 }
 
+/* Give the add button its primary brand color. */
 .task-form button {
   background: #5b67db;
   color: white;
 }
 
+/* Visually disable and protect the add button while the title is empty. */
 .task-form button:disabled {
   opacity: 0.45;
   cursor: not-allowed;
 }
 
+/* Stack task rows in a single vertical list. */
 .task-list {
   display: grid;
   gap: 10px;
@@ -77,6 +94,7 @@
   list-style: none;
 }
 
+/* Align each task title and its action controls in a row. */
 .task-item {
   display: flex;
   align-items: center;
@@ -87,6 +105,7 @@
   border-radius: 10px;
 }
 
+/* Keep the task title beside its status dot without overflow. */
 .task-title {
   display: flex;
   align-items: center;
@@ -94,11 +113,13 @@
   min-width: 0;
 }
 
+/* Allow long task titles to wrap safely. */
 .task-title strong {
   color: #25304a;
   overflow-wrap: anywhere;
 }
 
+/* Use red for the default pending status dot. */
 .status-dot {
   flex: 0 0 auto;
   width: 10px;
@@ -107,25 +128,30 @@
   background: #dc3545;
 }
 
+/* Use amber for the in-progress status dot. */
 .task-item.status-in-progress .status-dot {
   background: #f5a623;
 }
 
+/* Use green for the completed status dot. */
 .task-item.status-completed .status-dot {
   background: #35a96f;
 }
 
+/* Dim and strike through completed task titles. */
 .task-item.status-completed .task-title strong {
   color: #8992a3;
   text-decoration: line-through;
 }
 
+/* Keep status and delete controls together. */
 .task-actions {
   display: flex;
   gap: 8px;
   align-items: center;
 }
 
+/* Style the status dropdown. */
 .task-actions select {
   border: 1px solid #d6dde8;
   border-radius: 8px;
@@ -133,11 +159,13 @@
   background: white;
 }
 
+/* Style the delete button in a soft red warning treatment. */
 .delete-button {
   background: #fff0f0;
   color: #c83e4d;
 }
 
+/* Apply shared spacing and alignment to loading and error messages. */
 .empty,
 .error {
   text-align: center;
@@ -145,16 +173,19 @@
   border-radius: 9px;
 }
 
+/* Style the neutral loading or empty state. */
 .empty {
   color: #718096;
   background: #f7f9fc;
 }
 
+/* Style the accessible error state. */
 .error {
   color: #b42318;
   background: #fff1f0;
 }
 
+/* Adapt the card and controls for small screens. */
 @media (max-width: 620px) {
   .task-card {
     padding: 22px 16px;

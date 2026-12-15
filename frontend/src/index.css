@@ -1,6 +1,8 @@
 :root {
+  /* Set the default font stack and base text color. */
   font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   color: #25304a;
+  /* Set the page background. */
   background: #f4f7fb;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -9,17 +11,22 @@
 }
 
 * {
+  /* Include borders and padding inside each element's declared width. */
   box-sizing: border-box;
 }
 
 body {
+  /* Remove default body margin. */
   margin: 0;
+  /* Prevent layout from shrinking below mobile width. */
   min-width: 320px;
+  /* Make the body fill at least the viewport height. */
   min-height: 100vh;
 }
 
 button,
 input,
 select {
+  /* Use the same root typography for form controls. */
   font: inherit;
 }
